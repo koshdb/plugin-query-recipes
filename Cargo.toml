@@ -1,0 +1,19 @@
+[package]
+name = "kosh-query-recipes"
+description = "Query Recipes for Kosh"
+version = "1.0.0"
+edition = "2024"
+authors = ["Amit Anand"]
+license = "Apache-2.0"
+repository = "https://github.com/koshdb/plugin-query-recipes"
+publish = false
+
+[dependencies]
+kosh-plugin-sdk = { git = "https://github.com/koshdb/plugins", rev = "96d83daac7aaf9eb0c31e5b5c075b6bafd1e573d" }
+
+[dev-dependencies]
+serde_json = "1"
+
+[profile.release]
+lto = true
+strip = "symbols"
